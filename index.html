@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mail-workbench</title>
+<style>
+  body { font-family: system-ui, "Yu Gothic UI", sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.75; color: #222; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { color: #666; margin-top: 0; }
+  a { color: #1a5fb4; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #666; }
+</style>
+</head>
+<body>
+<h1>mail-workbench</h1>
+<p class="sub">A personal, read-only mail organiser / 個人用・読み取り専用のメール整理ツール</p>
+
+<p>mail-workbench is a desktop tool that one person runs on their own computer to sort their own Gmail: it flags suspicious mail, reads deadlines, and turns requests into a to-do list. It is not offered to anyone else.</p>
+
+<p>mail-workbench は、持ち主が自分の PC で動かし、自分の Gmail を整理するためのデスクトップのツールです。怪しいメールに印を付け、締め切りを読み取り、依頼をやることの一覧にします。ほかの人には提供していません。</p>
+
+<h2>What it does with Google / Google との関係</h2>
+<ul>
+  <li>Reads the owner's Gmail with the read-only scope <code>gmail.readonly</code>. It never sends, deletes or changes mail.<br>持ち主の Gmail を読み取り専用(<code>gmail.readonly</code>)で読みます。送信・削除・変更はしません。</li>
+  <li>Writes only to one calendar it created itself (<code>calendar.app.created</code>), and only items the owner approved.<br>書き込むのは、このツールが作った専用のカレンダー1つだけ(<code>calendar.app.created</code>)で、持ち主が承認した予定だけです。</li>
+</ul>
+
+<p><a href="privacy.html">Privacy policy / プライバシーポリシー</a></p>
+
+<footer>Personal use only. / 個人利用のみ。</footer>
+</body>
+</html>
